@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{body{@apply bg-paper text-ink font-b antialiased overflow-x-hidden}h1,h2,h3{@apply font-d;letter-spacing:-.035em}:focus-visible{@apply outline outline-2 outline-brand outline-offset-2}}
+@layer components{.wrap{@apply max-w-6xl mx-auto px-6}.btn{@apply inline-flex items-center justify-center h-12 px-7 rounded-full bg-brand text-paper font-bold transition hover:bg-ink}.field{@apply w-full rounded-xl bg-card border border-ink/15 px-4 py-3 focus:border-brand}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}

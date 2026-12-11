@@ -1,0 +1,7 @@
+export const links=[['/ideas','Ideas'],['/how-it-works','How it works'],['/consulting','Consulting'],['/contact','Contact']];
+export const ideas=[
+ {id:'dairy-cold-chain',tag:'Social impact',title:'Cold chains for village dairies',city:'Satara',stage:'Prototype',need:'Mentor and funding',problem:'Milk spoils before it reaches the collection centre.',plan:'Shared solar chillers that run without diesel.'},
+ {id:'clinic-queue',tag:'Health',title:'Clinic queue companion',city:'Lucknow',stage:'Early idea',need:'Technical partner',problem:'Patients wait for hours in crowded small clinics.',plan:'Turn alerts on the phone so people can wait elsewhere.'},
+ {id:'water-ledger',tag:'Sustainability',title:'Rooftop water ledger',city:'Pune',stage:'Pilot',need:'Business support',problem:'Housing societies cannot tell how much rain they save.',plan:'A shared, simple record of harvested water.'},
+ {id:'voice-learning',tag:'Technology',title:'Voice-first learning',city:'Madurai',stage:'Concept',need:'Mentor',problem:'Many learners share one basic phone and read little English.',plan:'Short voice lessons in regional languages.'}];
+export const steps=[['Share your idea','Tell us the problem, who has it and what you want to build.'],['Get it questioned','Mahadik & Company tests your assumptions before you spend money.'],['Make a plan','Leave with clear next steps, costs and risks.'],['Find your people','Meet mentors, partners or backers who fit your stage.']];
